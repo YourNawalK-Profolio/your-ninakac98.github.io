@@ -13,7 +13,11 @@ body {
 }
 
 header {
-    background: #111827;
+    background: linear-gradient(
+    135deg,
+    #0f172a,
+    #2563eb
+);
     color: red;
     position: sticky;
     top: 0;
