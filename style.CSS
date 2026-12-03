@@ -37,11 +37,11 @@ header {
 
 .nav-links {
 :root {
-    --primary: #0f172a;
-    --secondary: #1e40af;
-    --accent: #38bdf8;
+    --primary: #111827;
+    --secondary: #374151;
+    --accent: #f59e0b;
     --background: #f8fafc;
-    --text: #1e293b;
+    --text: #1f2937;
 }
 
     display: flex;
