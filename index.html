@@ -3,135 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My IT Portfolio</title>
+    <title>Landing Page</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation -->
     <header>
-        <nav>
-            <div class="logo">My Portfolio</div>
+        <nav class="navbar">
+            <div class="logo">MyBrand</div>
 
-            <ul>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <button id="themeToggle">🌙</button>
         </nav>
     </header>
 
-    <!-- Hero -->
-    <section class="hero">
+    <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Hello, I'm [Your Name]</h1>
-
-            <h2>IT Professional</h2>
-
+            <h1>Build Something Amazing</h1>
             <p>
-                Associate Degree Graduate • Networking Certificate Holder
-                • Learning CompTIA A+, HTML, CSS, JavaScript, Excel & SQL
+                Create stunning experiences with modern technology and beautiful design.
             </p>
-
-            <a href="#contact" class="btn">
-                Contact Me
-            </a>
+            <a href="#features" class="btn">Get Started</a>
         </div>
     </section>
 
-    <!-- About -->
-    <section id="about">
-        <h2>About Me</h2>
+    <section id="features" class="features">
+        <div class="card">
+            <h3>Fast</h3>
+            <p>Optimized for performance and speed.</p>
+        </div>
 
+        <div class="card">
+            <h3>Responsive</h3>
+            <p>Works perfectly on desktop, tablet, and mobile.</p>
+        </div>
+
+        <div class="card">
+            <h3>Modern</h3>
+            <p>Built using the latest web development practices.</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
         <p>
-            I am an IT professional with a strong foundation in
-            networking, troubleshooting, and technology. I enjoy
-            learning new skills and creating projects that help
-            improve efficiency and solve real-world problems.
+            We help businesses and individuals create beautiful digital experiences.
         </p>
     </section>
 
-    <!-- Skills -->
-    <section id="skills">
-        <h2>Technical Skills</h2>
+    <section id="contact" class="contact">
+        <h2>Stay Updated</h2>
+        <form id="newsletterForm">
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+            <button type="submit">Subscribe</button>
+        </form>
 
-        <div class="skills-container">
-            <div class="skill">Networking</div>
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">SQL</div>
-            <div class="skill">Excel</div>
-            <div class="skill">Microsoft Office</div>
-            <div class="skill">Technical Support</div>
-        </div>
+        <p id="message"></p>
     </section>
 
-    <!-- Education -->
-    <section id="education">
-        <h2>Education & Certifications</h2>
-
-        <div class="card">
-            <h3>Associate Degree</h3>
-            <p>Add your degree information here.</p>
-        </div>
-
-        <div class="card">
-            <h3>Networking Certificate</h3>
-            <p>Add your certification details here.</p>
-        </div>
-
-        <div class="card">
-            <h3>CompTIA A+</h3>
-            <p>Currently Studying</p>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="card">
-            <h3>Personal Portfolio Website</h3>
-            <p>
-                Built using HTML, CSS, and JavaScript to showcase
-                technical skills and accomplishments.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Excel Tracking Dashboard</h3>
-            <p>
-                Created spreadsheets with formulas, charts, and
-                data tracking features.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Networking Lab</h3>
-            <p>
-                Practiced configuring networks, troubleshooting,
-                and documenting solutions.
-            </p>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>Email: your.email@example.com</p>
-        <p>GitHub: github.com/yourusername</p>
-        <p>LinkedIn: linkedin.com/in/yourprofile</p>
-    </section>
-
-    <!-- Footer -->
     <footer>
-        <p>
-            © 2026 [Your Name] | IT Portfolio
-        </p>
+        <p>&copy; 2026 MyBrand. All Rights Reserved.</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
