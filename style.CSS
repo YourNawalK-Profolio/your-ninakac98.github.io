@@ -36,6 +36,14 @@ header {
 }
 
 .nav-links {
+:root {
+    --primary: #0f172a;
+    --secondary: #1e40af;
+    --accent: #38bdf8;
+    --background: #f8fafc;
+    --text: #1e293b;
+}
+
     display: flex;
     list-style: none;
     gap: 20px;
