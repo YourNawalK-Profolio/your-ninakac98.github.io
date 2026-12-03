@@ -5,44 +5,52 @@
 }
 
 body{
-    background:#e8e8e8;
-    font-family:Arial, Helvetica, sans-serif;
+    background:#ececec;
+    font-family:Arial, sans-serif;
     text-align:center;
-    color:#222;
 }
 
-/* Beige Banner */
+/* Top Layout */
 
 .banner{
     height:350px;
     background:
     linear-gradient(
         to bottom,
-        #e8e8e8 0%,
-        #e8e8e8 50%,
-        #b8ad9d 50%,
-        #b8ad9d 100%
+        #ececec 0%,
+        #ececec 50%,
+        #b4ab9b 50%,
+        #b4ab9b 100%
     );
 }
 
-/* Profile */
+/* Profile Circle */
 
-.profile-container{
+.profile-wrapper{
     margin-top:-280px;
 }
 
-.profile-container img{
-    width:320px;
-    height:320px;
+.profile-circle{
+    width:300px;
+    height:300px;
     border-radius:50%;
-    object-fit:cover;
-    border:8px solid transparent;
+    background:#d6d6d6;
+    margin:auto;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
-/* Content */
+.profile-circle span{
+    font-size:2rem;
+    color:#666;
+}
+
+/* Main Content */
 
 .content{
-    padding:40px 20px;
+    padding:40px 20px 80px;
 }
 
 .content h2{
@@ -53,34 +61,31 @@ body{
 
 .content h1{
     font-size:4rem;
-    font-weight:700;
-    letter-spacing:4px;
+    font-weight:bold;
     margin-bottom:25px;
+    letter-spacing:3px;
 }
 
 .content p{
     max-width:600px;
-    margin:0 auto 30px;
+    margin:auto;
     line-height:1.8;
     color:#444;
 }
 
-/* Button */
+/* Read More */
 
-.btn{
+.read-more{
+    display:inline-block;
+    margin-top:30px;
     text-decoration:none;
-    color:#222;
+    color:black;
     font-weight:bold;
-    letter-spacing:1px;
-    border-bottom:2px solid #222;
+    border-bottom:2px solid black;
     padding-bottom:5px;
 }
 
-.btn:hover{
-    color:#555;
-}
-
-/* About Section */
+/* About */
 
 .about{
     padding:80px 20px;
@@ -88,7 +93,6 @@ body{
 
 .about h2{
     margin-bottom:20px;
-    font-size:2rem;
 }
 
 .about p{
@@ -99,12 +103,12 @@ body{
 
 @media(max-width:768px){
 
-    .profile-container img{
+    .profile-circle{
         width:220px;
         height:220px;
     }
 
-    .profile-container{
+    .profile-wrapper{
         margin-top:-220px;
     }
 
